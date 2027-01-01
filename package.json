@@ -1,1 +1,14 @@
-{"name":"agent-eval-ai","version":"0.1.0","private":true,"scripts":{"build":"tsc","test":"npm run build && node dist/demo.js"},"devDependencies":{"typescript":"^5.6.3"}}
+{
+  "name": "agent-eval-ai",
+  "version": "0.2.0",
+  "private": true,
+  "scripts": {
+    "build": "tsc",
+    "test": "npm run build && node dist/demo.js && node dist/advanced-test.js",
+    "eval": "npm run build --silent && node dist/cli.js"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3",
+    "@types/node": "^22.0.0"
+  }
+}
